@@ -1,0 +1,8 @@
+{
+  "version": "1.2.7",
+  "url": "SKU-Tool.exe",
+  "sha256": "964faec23ff5e6cd7301b96b96c03afcef5a614b6d7a80b6eca02b2aabb4b50f",
+  "size": 39381110,
+  "notes": "优化高DPI窗口、输出路径和自动目录入口；加入中文安装程序、内置更新、安全Excel预检并升级依赖。",
+  "mandatory": false
+}
