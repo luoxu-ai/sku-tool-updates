@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.7/SKU-Tool.exe",
-  "sha256": "a5f6bb5000b4f45c5d74b4a5a711f1ef9367d72f5ad4824c9570344d0039358c",
-  "size": 39381775,
-  "notes": "优化高DPI窗口、输出路径和自动目录入口；加入中文安装程序、GitHub内置更新、安全Excel预检并升级依赖。",
+  "version": "1.2.8",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.8/SKU-Tool.exe",
+  "sha256": "3b239ac22ca701e937585a1df963787e8155679738a10043a0680d49235189ce",
+  "size": 39383519,
+  "notes": "修复第5行及可变表头、合并单元格写入失败；DE/UK优先包装尺寸，US优先尺寸；首次启动的手动输出与自动工作区保持为空并由用户选择。",
   "mandatory": false
 }
