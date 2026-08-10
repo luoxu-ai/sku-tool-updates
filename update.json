@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.8/SKU-Tool.exe",
-  "sha256": "3b239ac22ca701e937585a1df963787e8155679738a10043a0680d49235189ce",
-  "size": 39383519,
-  "notes": "修复第5行及可变表头、合并单元格写入失败；DE/UK优先包装尺寸，US优先尺寸；首次启动的手动输出与自动工作区保持为空并由用户选择。",
+  "version": "1.2.9",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.9/SKU-Tool.exe",
+  "sha256": "0ab919ca7cd714ba2e230615580c1dfda8a63bdeb35bb15fdfb6faf58a792d6c",
+  "size": 39382983,
+  "notes": "修复物流信息误入 SKU 和中文名；优化飘带蝴蝶结与飞机盒组合规则；隐藏内部更新地址。",
   "mandatory": false
 }
