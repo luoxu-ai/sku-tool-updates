@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.9/SKU-Tool.exe",
-  "sha256": "0ab919ca7cd714ba2e230615580c1dfda8a63bdeb35bb15fdfb6faf58a792d6c",
-  "size": 39382983,
-  "notes": "修复物流信息误入 SKU 和中文名；优化飘带蝴蝶结与飞机盒组合规则；隐藏内部更新地址。",
+  "version": "1.2.10",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.10/SKU-Tool.exe",
+  "sha256": "3ca9cd0f97e6d05fba30b9497c783bf3f9f763fc32672a951934f641e7850cb6",
+  "size": 39406157,
+  "notes": "修复商品行漏处理，优化单品与组合品规则，并完善 US、DE、UK 表格兼容。",
   "mandatory": false
 }
