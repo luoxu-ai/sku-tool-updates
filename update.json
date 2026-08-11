@@ -1,8 +1,8 @@
 {
-  "version": "1.2.16",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.16/SKU-Tool-Setup-v1.2.16.exe",
-  "sha256": "57062F3B3A61CA0A605107C3166F9627F0BAFA380F2136F2FE63C9FD2588F35B",
-  "size": 39187980,
-  "notes": "学习两份最新人工结果，优化桌布、美妆蛋、发网、板擦、纸屑、蜂窝摆件、袜套与冰袖规则；在线更新改为下载完整中文安装程序。",
+  "version": "1.2.17",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.17/SKU-Tool-Setup-v1.2.17.exe",
+  "sha256": "E110E3264B41A555E80DE0AB23B649FC395B8C02BA1DC7F2299CB230CDE126D4",
+  "size": 27014494,
+  "notes": "修复部分电脑安装后无法加载 python312.dll 的问题；运行库改为安装到固定目录，不再从系统临时目录解压加载。",
   "mandatory": false
 }
