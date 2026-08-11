@@ -1,8 +1,8 @@
 {
-  "version": "1.2.14",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.14/SKU-Tool.exe",
-  "sha256": "4f3305cc71dc1c5df828d15ed6b7c4181061e4c01d196657a2d6dfa5f7609bf8",
-  "size": 39409010,
-  "notes": "修复更新包与软件位于不同磁盘时无法覆盖旧 EXE 的问题，并增加安装后哈希校验与失败恢复。",
+  "version": "1.2.16",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.16/SKU-Tool-Setup-v1.2.16.exe",
+  "sha256": "57062F3B3A61CA0A605107C3166F9627F0BAFA380F2136F2FE63C9FD2588F35B",
+  "size": 39187980,
+  "notes": "学习两份最新人工结果，优化桌布、美妆蛋、发网、板擦、纸屑、蜂窝摆件、袜套与冰袖规则；在线更新改为下载完整中文安装程序。",
   "mandatory": false
 }
