@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.12/SKU-Tool.exe",
-  "sha256": "feee1246ee6fa83ddba052b4ad95741ec7b32cba11a6708bad0aad66b28f8048",
-  "size": 39407145,
-  "notes": "修复在线更新关闭后未能替换程序的问题，并避免更新清单缓存导致版本提示反复。",
+  "version": "1.2.14",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.14/SKU-Tool.exe",
+  "sha256": "4f3305cc71dc1c5df828d15ed6b7c4181061e4c01d196657a2d6dfa5f7609bf8",
+  "size": 39409010,
+  "notes": "修复更新包与软件位于不同磁盘时无法覆盖旧 EXE 的问题，并增加安装后哈希校验与失败恢复。",
   "mandatory": false
 }
