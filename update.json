@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
-  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.10/SKU-Tool.exe",
-  "sha256": "3ca9cd0f97e6d05fba30b9497c783bf3f9f763fc32672a951934f641e7850cb6",
-  "size": 39406157,
-  "notes": "修复商品行漏处理，优化单品与组合品规则，并完善 US、DE、UK 表格兼容。",
+  "version": "1.2.12",
+  "url": "https://github.com/luoxu-ai/sku-tool-updates/releases/download/v1.2.12/SKU-Tool.exe",
+  "sha256": "feee1246ee6fa83ddba052b4ad95741ec7b32cba11a6708bad0aad66b28f8048",
+  "size": 39407145,
+  "notes": "修复在线更新关闭后未能替换程序的问题，并避免更新清单缓存导致版本提示反复。",
   "mandatory": false
 }
